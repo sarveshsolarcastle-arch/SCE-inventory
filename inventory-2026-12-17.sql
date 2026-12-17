@@ -1,4 +1,4 @@
--- Inventory database dump — 2026-12-17T00:42:20.128Z
+-- Inventory database dump — 2026-12-17T22:39:17.656Z
 PRAGMA foreign_keys=OFF;
 BEGIN TRANSACTION;
 DROP TABLE IF EXISTS "Site";
